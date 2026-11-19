@@ -5,11 +5,11 @@ set -gx MANPAGER 'less -R --use-color -Dd+r -Du+b'
 set -gx MASON_LSP_DIR $HOME/.local/mason
 set -gx ZIG_BUILD_ERROR_STYLE minimal # `--error-style verbose` for defaults
 
-fish_add_path -g \
-    $HOME/.local/bin \
-    $HOME/go/bin \
-    $HOME/.cargo/bin \
-    $HOME/.zvm/bin \
+fish_add_path -g       \
+    $HOME/.local/bin   \
+    $HOME/go/bin       \
+    $HOME/.cargo/bin   \
+    $HOME/.zvm/bin     \
     $MASON_LSP_DIR/bin
 
 if status is-interactive
