@@ -183,7 +183,7 @@ if status is-interactive
     # shell integrations
 
     if type -q cs
-        cs shell fish | source
+        cs shell fish --csd-flags='--strategy=blocking' | source
     end
 
     if type -q fzf
